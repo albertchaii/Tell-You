@@ -3,6 +3,10 @@
     {
       "source": "/api/bible/:path*",
       "destination": "https://beeble.vercel.app/api/v1/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }
