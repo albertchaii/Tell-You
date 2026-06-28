@@ -1,0 +1,188 @@
+.contact-page {
+  background: linear-gradient(180deg, var(--white) 0%, #fff8ed 100%);
+  color: var(--charcoal);
+}
+
+.contact-hero {
+  position: relative;
+  min-height: 42vh;
+  min-height: 42svh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 88px max(28px, var(--safe-left)) 82px max(28px, var(--safe-right));
+  background: var(--charcoal);
+}
+
+.contact-hero__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  filter: brightness(0.58) saturate(0.96);
+}
+
+.contact-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(30, 18, 20, 0.92) 0%, rgba(75, 29, 38, 0.64) 50%, rgba(30, 18, 20, 0.24) 100%),
+    linear-gradient(180deg, rgba(30, 18, 20, 0.08) 0%, rgba(30, 18, 20, 0.72) 100%);
+}
+
+.contact-hero__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.contact-eyebrow {
+  margin-bottom: 14px;
+  color: var(--gold-light);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+}
+
+.contact-eyebrow--dark {
+  color: var(--maroon);
+}
+
+.contact-hero h1 {
+  max-width: 760px;
+  color: var(--white);
+  font-size: clamp(2.6rem, 7vw, 5.4rem);
+  line-height: 0.96;
+  margin-bottom: 18px;
+}
+
+.contact-hero p:last-child {
+  max-width: 600px;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: clamp(1rem, 2vw, 1.18rem);
+  font-weight: 500;
+  line-height: 1.72;
+}
+
+.contact-section {
+  padding: 72px max(24px, var(--safe-left)) 96px max(24px, var(--safe-right));
+}
+
+.contact-section__inner {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  gap: 22px;
+}
+
+.contact-card {
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(30px, 4vw, 46px);
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(123, 45, 59, 0.12);
+  border-radius: 8px;
+  box-shadow: 0 20px 58px rgba(44, 44, 44, 0.08);
+}
+
+.contact-card--main {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, #fff8ed 100%);
+}
+
+.contact-card h2 {
+  margin-bottom: 14px;
+  color: var(--charcoal);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1;
+}
+
+.contact-card p:not(.contact-eyebrow) {
+  max-width: 580px;
+  margin-bottom: 28px;
+  color: var(--gray-600);
+  font-size: 1.03rem;
+  line-height: 1.78;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: auto;
+}
+
+.contact-phone {
+  color: var(--maroon);
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.contact-link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 13px 24px;
+  color: var(--maroon);
+  border: 1px solid rgba(123, 45, 59, 0.18);
+  border-radius: 999px;
+  background: var(--white);
+  font-weight: 800;
+  transition: background var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.contact-link:hover {
+  background: var(--maroon);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .contact-section {
+    padding-top: 48px;
+  }
+
+  .contact-section__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-hero {
+    min-height: 38vh;
+    min-height: 38svh;
+    padding: 68px 20px 58px;
+  }
+
+  .contact-hero__overlay {
+    background:
+      linear-gradient(180deg, rgba(30, 18, 20, 0.18) 0%, rgba(30, 18, 20, 0.88) 100%),
+      linear-gradient(90deg, rgba(75, 29, 38, 0.72), rgba(75, 29, 38, 0.18));
+  }
+
+  .contact-section {
+    padding: 40px 16px 64px;
+  }
+
+  .contact-card {
+    min-height: auto;
+    padding: 28px 22px;
+  }
+
+  .contact-actions,
+  .contact-actions .btn,
+  .contact-link {
+    width: 100%;
+  }
+}
